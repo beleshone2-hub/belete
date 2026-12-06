@@ -240,7 +240,7 @@ const $ = id => document.getElementById(id);
 let lang = "am";
 try { lang = localStorage.getItem("belete-lang") || "am"; } catch (e) {}
 if (lang !== "am" && lang !== "en") lang = "am";
-const live = { win: { version: "3.6", url: "#install" }, and: { version: "1.4", url: "#install" }, plans: { "1m": 99, "6m": 299, "1y": 499 }, sigs: null };
+const live = { win: { version: "3.6", url: "https://github.com/beleshone2-hub/belete/releases/download/v3.6/BeleteAntivirus-Setup-3.6.exe" }, and: { version: "1.4", url: "https://github.com/beleshone2-hub/belete/releases/latest" }, plans: { "1m": 99, "6m": 299, "1y": 499 }, sigs: null };
 const isAndroid = /Android/i.test(navigator.userAgent);
 let os = isAndroid ? "and" : "win";
 
